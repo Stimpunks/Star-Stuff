@@ -1,8 +1,8 @@
 ---
 title: "Glimmer Wire"
 url: "https://starstuff.earth/collection-glimmer-wire.html"
-updated: "2026-11-20"
-description: "The weekly graded scan behind Glimmers, one page per edition. Thirteen editions so far, ninety-seven items filed and seventy-four held — every one carrying its grade and, more usefully, what was actually read and what was not. The section that earns the page is Held, which lists what we declined and why. A fifth sorting axis on this site: these sort by issue."
+updated: "2026-11-27"
+description: "The weekly graded scan behind Glimmers, one page per edition. Fourteen editions so far, one hundred and five items filed and eighty held — every one carrying its grade and, more usefully, what was actually read and what was not. The section that earns the page is Held, which lists what we declined and why. A fifth sorting axis on this site: these sort by issue."
 licence: "CC-BY-SA-4.0"
 licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 fact_check: "https://github.com/Stimpunks/Star-Stuff/blob/main/FACTCHECK.md"
@@ -15,7 +15,7 @@ generated_by: "tools/build-markdown.mjs, from the page's own <main> landmark"
 
 # *Glimmer Wire*
 
-A Star Stuff collection · 13 editions · weekly, Fridays · started 2 September 2026
+A Star Stuff collection · 14 editions · weekly, Fridays · started 2 September 2026
 
 A weekly read of what is going well in science and medicine, **graded before it is enjoyed**. This is the scan that sits behind [Glimmers](https://starstuff.earth/collection-glimmers.html), published with its grades showing rather than kept in a drafts folder. One page per edition, newest first, and nothing is ever deleted — including the thin weeks.
 
@@ -30,6 +30,18 @@ Nothing here is a source; it is a list of leads. What the grades mean, and why e
 ## The editions
 
 Newest first. Each card gives the tally and the median lag; the Details hold what the edition got wrong and what it could not open.
+
+### [Edition Fourteen](https://starstuff.earth/glimmer-wire-2026-11-27.html)
+
+27 November 2026 · Glimmer Wire · 8 filed, 6 held
+
+*The week three papers from three fields that do not read each other all found a category drawn across something with no seam in it.*
+
+Twenty-six Eocene skulls sorted into two sexes by eye in the 1870s and failing their first formal test, fourteen thousand cortical neurons that are categorical at one scale and not another, a narwhal tusk made straight by two opposite twists, ninety-two scientists who cannot agree what science is, and a 194-year-old tortoise whose keepers would not let anyone take his blood.
+
+**Details**
+
+**Nine full texts, the most this page has carried — seven versions of record, one author manuscript and one preprint — and two of the nine are not graded verified because of what they are.** **Eight filed at 9 to 134 days, median 43, the most evenly spread distribution yet: six verified, one plausible, one contested.** **The spine arrived three times from three fields.** Uintatheres have been “a classic example of dramatic sexual dimorphism” since the 1870s and the hypothesis “has never been formally tested”; tested on 26 skulls against 23 bison as a control, “purported females and males were distributed widely and unpredictably across the dendrogram.” A preprint on 14,000 cortical neurons finds selectivity categorical between regions and “rare and limited to primary sensory areas” within them. And a deep-learning study cuts two continuous brain–behaviour dimensions in 3,508 children into three “biotypes” with a mixture model, which is graded contested for exactly that. *A physics PhD student in the fourth paper says it in one line: “I’m not sure nature really cares about natural kinds.”* **The best thing in the tortoise paper is its Limitations section:** “St. Helena officials restricted blood draws to prevent any risk of infection,” which cost the team long-read sequencing, RNA-seq and the test of their own hypothesis — and Jonathan is already carded on this site, where our field guide calls him a *Seychelles* giant tortoise while the paper sequences him as an Aldabra. **Six held, one of them a paper from 2022** carried in the present tense at a lag of 1,612 days, and one with no paper behind it at all. **A correction is ours:** last week’s “not one publisher’s own site served a paper” was a week’s observation written as a rule, and PLOS served two on first request. *And the machine-image census went 13 back down to 9 of 78, so last week’s record jump was a spike and not a trend.*
 
 ### [Edition Thirteen](https://starstuff.earth/glimmer-wire-2026-11-20.html)
 
@@ -217,12 +229,12 @@ That last one is why the page exists. A fact-check ledger records what we checke
 
 Nothing filed here may be promoted to a zine, a [Glimmers](https://starstuff.earth/collection-glimmers.html) entry or a card without the primary source first, a [changelog](https://starstuff.earth/changelog.html) entry and its row in the fact-check ledger. The digest is a set of *leads*. Lifting a figure out of it and printing it elsewhere would be laundering a search summary into a fact, which is the precise failure this collection was built to make visible — and which the second edition committed, then published about itself.
 
-Two of the twelve editions have been amended after publication, and the amendments are on the pages rather than in a footnote. The second edition’s is the instructive one: re-run against the primaries, it upgraded one item, corrected all six, and the two sharpest corrections turned out to be *ours* rather than the coverage’s — we had misread a paper’s title, and described a physics result using the wrong physics. [Too Good to Check](https://starstuff.earth/too-good-to-check.html) names the ways a fact goes wrong here; this collection is where you can watch it happen.
+Two of the fourteen editions have been amended after publication, and the amendments are on the pages rather than in a footnote. The second edition’s is the instructive one: re-run against the primaries, it upgraded one item, corrected all six, and the two sharpest corrections turned out to be *ours* rather than the coverage’s — we had misread a paper’s title, and described a physics result using the wrong physics. [Too Good to Check](https://starstuff.earth/too-good-to-check.html) names the ways a fact goes wrong here; this collection is where you can watch it happen.
 
 ## Off the reading chain, on purpose
 
 Nearly every page on this site is linked into a single prev/next reading order, from [Start Here](https://starstuff.earth/collection-start-here.html) through to the last broadside. **This collection and every edition sit outside it**, for the same reason every [working paper](https://starstuff.earth/collection-notes.html) does: threading a weekly scan between two zines would drop a maintenance document into the middle of somebody’s reading. The editions carry prev/next to *each other* instead, which is a local order through the archive rather than a link in the site’s chain.
 
 [Stimpunks Foundation](https://stimpunks.org/) × [More Realms](https://morerealms.com/) · Glimmer Wire · L★S
- A collection, not a folder · 13 editions · one page each, nothing deleted · off the reading chain, on purpose
+ A collection, not a folder · 14 editions · one page each, nothing deleted · off the reading chain, on purpose
  stimpunks.org · morerealms.com · starstuff.earth · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)

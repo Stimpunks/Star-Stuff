@@ -1,7 +1,7 @@
 ---
 title: "Glimmer Wire"
 url: "https://starstuff.earth/glimmer-wire-2026-11-20.html"
-updated: "2026-11-20"
+updated: "2026-11-27"
 description: "Edition thirteen of Glimmer Wire, 20 November 2026 — the weekly graded scan behind Glimmers. Eight items filed, six held, six papers read end to end, median lag 12 days. A deficit hypothesis about Autistic brains rejected by the people who held it, two penguin populations whose average describes neither, a retrovirus that is in the chimpanzee and not in us, the most crooked face in any mammal, and a brain wave that was never the decision."
 collection: "Glimmer Wire"
 licence: "CC-BY-SA-4.0"
