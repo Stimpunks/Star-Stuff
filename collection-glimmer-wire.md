@@ -1,8 +1,8 @@
 ---
 title: "Glimmer Wire"
 url: "https://starstuff.earth/collection-glimmer-wire.html"
-updated: "2026-11-27"
-description: "The weekly graded scan behind Glimmers, one page per edition. Fourteen editions so far, one hundred and five items filed and eighty held — every one carrying its grade and, more usefully, what was actually read and what was not. The section that earns the page is Held, which lists what we declined and why. A fifth sorting axis on this site: these sort by issue."
+updated: "2026-12-04"
+description: "The weekly graded scan behind Glimmers, one page per edition. Fifteen editions so far, one hundred and twelve items filed and eighty-six held — every one carrying its grade and, more usefully, what was actually read and what was not. The section that earns the page is Held, which lists what we declined and why. A fifth sorting axis on this site: these sort by issue."
 licence: "CC-BY-SA-4.0"
 licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 fact_check: "https://github.com/Stimpunks/Star-Stuff/blob/main/FACTCHECK.md"
@@ -15,7 +15,7 @@ generated_by: "tools/build-markdown.mjs, from the page's own <main> landmark"
 
 # *Glimmer Wire*
 
-A Star Stuff collection · 14 editions · weekly, Fridays · started 2 September 2026
+A Star Stuff collection · 15 editions · weekly, Fridays · started 2 September 2026
 
 A weekly read of what is going well in science and medicine, **graded before it is enjoyed**. This is the scan that sits behind [Glimmers](https://starstuff.earth/collection-glimmers.html), published with its grades showing rather than kept in a drafts folder. One page per edition, newest first, and nothing is ever deleted — including the thin weeks.
 
@@ -30,6 +30,18 @@ Nothing here is a source; it is a list of leads. What the grades mean, and why e
 ## The editions
 
 Newest first. Each card gives the tally and the median lag; the Details hold what the edition got wrong and what it could not open.
+
+### [Edition Fifteen](https://starstuff.earth/glimmer-wire-2026-12-04.html)
+
+4 December 2026 · Glimmer Wire · 7 filed, 6 held
+
+*The week six of the seven filed papers reported that something expected is not there — which is the one kind of finding a headline cannot carry.*
+
+No frequency map in the bottom fifth of the ear, no directional selection behind two million years of our own skulls, no risk-scaling in a blackbird facing a rattlesnake, no sweetness in a thousand-year-old melon, a crustal fingerprint that stops appearing 2.63 billion years ago, and a galaxy holding four thousandths of the Sun’s oxygen.
+
+**Details**
+
+**Six of the seven filed papers report an absence, and the work of establishing one is visible in every one of them.** A team had to build a method that “reduces low-frequency noise by a factor of 100” before it could show that tonotopy — called in that same paper “the most fundamental organizing principle of the auditory system” — “does not apply to the apical 20% of the cochlea,” the two octaves nobody had ever measured, which are the octaves carrying the human voice. **Eighty-seven *Homo* skulls were fitted against six evolutionary models and directional selection came last:** “strongest support for models of neutral evolution (Unbiased Random Walk) and stasis across both lineages,” and “a limited role for gradual directional selection” — the progress story about our own heads, tested by the field on its own specimens and declined. **Seven filed at 10 to 198 days, median 86 — three verified, three plausible, one contested**, the contested one a paper that calls its own central reading “this conjecture” in print. **Eight full texts, six of them versions of record.** **Six held, three of them held *because* we read them.** A blue-zone paper whose Discussion says the analysis “cannot determine whether any of these factors contributed” under a headline promising secrets; a hypothesis paper with a section titled “Counter-Arguments and How to Test the Hypothesis” under “Scientists may know why”; and a supernova-remnant paper whose headline reports its premise. **One is held because we filed it eight days before the wire did.** *And the machine-image census fell from 9 of 78 to 5 of 88 — but four of the five now sit on human bodies and brains, where last week all nine sat on physics and astronomy.*
 
 ### [Edition Fourteen](https://starstuff.earth/glimmer-wire-2026-11-27.html)
 
@@ -229,12 +241,12 @@ That last one is why the page exists. A fact-check ledger records what we checke
 
 Nothing filed here may be promoted to a zine, a [Glimmers](https://starstuff.earth/collection-glimmers.html) entry or a card without the primary source first, a [changelog](https://starstuff.earth/changelog.html) entry and its row in the fact-check ledger. The digest is a set of *leads*. Lifting a figure out of it and printing it elsewhere would be laundering a search summary into a fact, which is the precise failure this collection was built to make visible — and which the second edition committed, then published about itself.
 
-Two of the fourteen editions have been amended after publication, and the amendments are on the pages rather than in a footnote. The second edition’s is the instructive one: re-run against the primaries, it upgraded one item, corrected all six, and the two sharpest corrections turned out to be *ours* rather than the coverage’s — we had misread a paper’s title, and described a physics result using the wrong physics. [Too Good to Check](https://starstuff.earth/too-good-to-check.html) names the ways a fact goes wrong here; this collection is where you can watch it happen.
+Two of the fifteen editions have been amended after publication, and the amendments are on the pages rather than in a footnote. The second edition’s is the instructive one: re-run against the primaries, it upgraded one item, corrected all six, and the two sharpest corrections turned out to be *ours* rather than the coverage’s — we had misread a paper’s title, and described a physics result using the wrong physics. [Too Good to Check](https://starstuff.earth/too-good-to-check.html) names the ways a fact goes wrong here; this collection is where you can watch it happen.
 
 ## Off the reading chain, on purpose
 
 Nearly every page on this site is linked into a single prev/next reading order, from [Start Here](https://starstuff.earth/collection-start-here.html) through to the last broadside. **This collection and every edition sit outside it**, for the same reason every [working paper](https://starstuff.earth/collection-notes.html) does: threading a weekly scan between two zines would drop a maintenance document into the middle of somebody’s reading. The editions carry prev/next to *each other* instead, which is a local order through the archive rather than a link in the site’s chain.
 
 [Stimpunks Foundation](https://stimpunks.org/) × [More Realms](https://morerealms.com/) · Glimmer Wire · L★S
- A collection, not a folder · 14 editions · one page each, nothing deleted · off the reading chain, on purpose
+ A collection, not a folder · 15 editions · one page each, nothing deleted · off the reading chain, on purpose
  stimpunks.org · morerealms.com · starstuff.earth · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)

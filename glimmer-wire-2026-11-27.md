@@ -1,7 +1,7 @@
 ---
 title: "Glimmer Wire"
 url: "https://starstuff.earth/glimmer-wire-2026-11-27.html"
-updated: "2026-11-27"
+updated: "2026-12-04"
 description: "Edition fourteen of Glimmer Wire, 27 November 2026 — the weekly graded scan behind Glimmers. Eight items filed, six held, seven versions of record read end to end, median lag 43 days. A hundred and fifty years of reading one animal’s variation as two sexes, ninety-two scientists who cannot agree what science is, a narwhal tusk built from two opposite twists, and a 194-year-old tortoise whose keepers would not let anyone take his blood."
 collection: "Glimmer Wire"
 licence: "CC-BY-SA-4.0"
